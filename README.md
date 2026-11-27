@@ -18,7 +18,7 @@ O processo de raspagem (Web Scraping) foi desenhado para ser contínuo e resilie
 - A editoria da matéria é inferida, sempre que possível, a partir da própria estrutura da URL.
 
 ### 📊 Dados Coletados
-Para cada notícia processada, o método extrai as seguintes informações e metadados:
+Para cada notícia processada, os códigos tentam extrair as seguintes informações e metadados:
 - [x] Site e URL original
 - [x] Autor(a)
 - [x] Data de publicação
@@ -39,4 +39,4 @@ O levantamento utilizou um dicionário de palavras-chave com termos adaptados pa
 
 Para aumentar a precisão e reduzir a extração de matérias irrelevantes (falsos positivos), o script utiliza um sistema de **truncagem**. As palavras-chave são combinadas cruzando um "eixo central" com um "assunto", refinando os resultados para que atendam estritamente aos objetivos da pesquisa. 
 
-> 💡 **Nota:** Todas as palavras-chave utilizadas para a extração e os seus respectivos scripts, separados por portal, encontram-se disponíveis no **COLOCAR ONDE** deste projeto.
+> 💡 **Nota:** Todas as palavras-chave utilizadas para a extração e os seus respectivos scripts, separados por portal, encontram-se disponíveis no ... deste projeto.
